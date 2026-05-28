@@ -1,0 +1,15 @@
+{
+  "name": "cqrs-nodejs",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "projection": "node index.js projection",
+    "commands":   "node index.js commands",
+    "query":      "node index.js query",
+    "demo":       "node index.js demo"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "ioredis": "^5.3.2"
+  }
+}

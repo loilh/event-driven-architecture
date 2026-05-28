@@ -1,0 +1,13 @@
+{
+  "name": "pubsub-kafka-nodejs",
+  "version": "1.0.0",
+  "description": "Kafka Pub/Sub example in Node.js",
+  "type": "module",
+  "scripts": {
+    "producer": "node producer.js",
+    "consumer": "node consumer.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  }
+}

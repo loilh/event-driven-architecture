@@ -1,0 +1,13 @@
+{
+  "name": "saga-nodejs",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "order":     "node order-service.js",
+    "payment":   "node payment-service.js",
+    "inventory": "node inventory-service.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.3"
+  }
+}

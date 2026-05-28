@@ -1,0 +1,12 @@
+{
+  "name": "pubsub-nats-nodejs",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "publisher":  "node publisher.js",
+    "subscriber": "node subscriber.js"
+  },
+  "dependencies": {
+    "nats": "^2.19.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "event-sourcing-nodejs",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "uuid": "^9.0.1"
+  }
+}

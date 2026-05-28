@@ -1,0 +1,12 @@
+{
+  "name": "pubsub-rabbitmq-nodejs",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "producer": "node producer.js",
+    "consumer": "node consumer.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.4"
+  }
+}
